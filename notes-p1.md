@@ -1,1 +1,1 @@
-r-01a-rootrepo-scoped-allow 1797114421
+r-01b-rootrepo-restrict-other 1797114448
